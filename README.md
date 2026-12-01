@@ -1,5 +1,8 @@
 # No-Code Web Editörü
 
+> **Kurs:** Bu editör, Udemy üzerindeki eğitim setinin bir parçasıdır. Kursa ve derslere
+> [Okan Kaplan – Udemy profili](https://www.udemy.com/user/okan-kaplan-7/) üzerinden ulaşabilirsiniz.
+
 Kurslarda kullanılması amaçlanan, tarayıcı tabanlı bir görsel sayfa editörü. Boş bir çalışma alanında bölümler ve zengin içerikler oluşturabilir, sonucu önizleyebilir ve HTML olarak indirebilirsiniz.
 
 ## Başlangıç
